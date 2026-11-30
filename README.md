@@ -6,7 +6,7 @@ Una candidatura indipendente di Gabriele Corso. Ho ripreso il linguaggio visivo 
 
 ## Provalo con il primo progetto reale
 
-Apri Studio e seleziona **Valuta un possibile pilota**. Scegli chi dovrebbe provarlo, che cosa osservare e il prossimo passo. Scarica il brief: la valutazione resta sul tuo dispositivo e non richiede un account. La scheda di Build è il primo caso: puoi leggere la [discussione pubblica](https://github.com/gabrielecorso8/datapizzabuild/issues/1) e proporre un contributo o un impiego concreto. Per presentare il tuo progetto, indica idea, mercato, demo, problema e prossimo passo. Conferma la pubblicazione su GitHub e aggiorna la bacheca. La scheda è consultabile anche da altri dispositivi.
+Apri Studio e seleziona **Prepara un test**. Scegli chi dovrebbe provarlo, che cosa osservare e il prossimo passo. Scarica il brief: la valutazione resta sul tuo dispositivo e non richiede un account. La scheda di Build è il primo caso: puoi leggere la [discussione pubblica](https://github.com/gabrielecorso8/datapizzabuild/issues/1) e proporre un contributo o un impiego concreto. Per presentare il tuo progetto, indica idea, mercato, demo, problema e prossimo passo. Conferma la pubblicazione su GitHub e aggiorna la bacheca. La scheda è consultabile anche da altri dispositivi.
 
 ## Come funziona
 
@@ -23,3 +23,7 @@ Un team curatoriale potrebbe leggere un problema aziendale e cercare una prova g
 Il mio percorso unisce formazione tecnica, filosofia e AI Development. Vi propongo di valutare il mio lavoro partendo dal prodotto stesso. Mi piacerebbe seguire con voi un piccolo pilota: raccogliere i primi progetti, osservare dove gli autori si bloccano e capire quali incontri producono valore.
 
 [Contatto](https://gabrielecorso8.github.io/datapizzabuild/#contact) · [Portfolio](https://gabrielecorso8.github.io/gabriele-corso-portfolio/)
+
+### Fonti della proposta
+
+[Istat, Imprese e ICT 2025](https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2025/) misura l’adozione nelle imprese con almeno 10 addetti. La descrizione di community e servizi proviene dal [sito Datapizza](https://datapizza.tech/it). L’interesse per Build rimane un’ipotesi da testare.
