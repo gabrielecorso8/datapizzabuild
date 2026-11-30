@@ -26,4 +26,4 @@
   
 function route(){const hash=location.hash.slice(1),id=['studio','contact'].includes(hash)?hash:'home';for(const k of ['home','studio','contact'])document.getElementById(k).hidden=k!==id;if(hash==='percorso')$('#percorso').scrollIntoView();else window.scrollTo(0,0)}route();addEventListener('hashchange',route);
 const rail=$('.rail'),cards=[...rail.children];function current(){return cards.reduce((best,c,i)=>Math.abs(c.offsetLeft-rail.scrollLeft)<Math.abs(cards[best].offsetLeft-rail.scrollLeft)?i:best,0)}function sync(){let i=current();$('#step').value=(i+1)+' di 3';$('#prev').disabled=i===0;$('#next').disabled=i===2}function move(d){rail.scrollTo({left:cards[Math.max(0,Math.min(2,current()+d))].offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}$('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);rail.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}};rail.onscroll=sync;addEventListener('resize',sync);sync();
-</script><script src="./hub.js"></script></body></html>
+</script><script src="./hub.js?v=studio-20261130b"></script></body></html>
