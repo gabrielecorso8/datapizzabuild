@@ -6,7 +6,7 @@ Una candidatura indipendente di Gabriele Corso. Ho ripreso il linguaggio visivo 
 
 ## Provalo con il primo progetto reale
 
-Apri Studio e cerca “recruiting”. La scheda di Build è il primo caso: puoi leggere la [discussione pubblica](https://github.com/gabrielecorso8/datapizzabuild/issues/1) e proporre un contributo o un impiego concreto. Per presentare il tuo progetto, indica idea, mercato, demo, problema e prossimo passo. Conferma la pubblicazione su GitHub e aggiorna la bacheca. La scheda è consultabile anche da altri dispositivi.
+Apri Studio e seleziona **Valuta un possibile pilota**. Scegli chi dovrebbe provarlo, che cosa osservare e il prossimo passo. Scarica il brief: la valutazione resta sul tuo dispositivo e non richiede un account. La scheda di Build è il primo caso: puoi leggere la [discussione pubblica](https://github.com/gabrielecorso8/datapizzabuild/issues/1) e proporre un contributo o un impiego concreto. Per presentare il tuo progetto, indica idea, mercato, demo, problema e prossimo passo. Conferma la pubblicazione su GitHub e aggiorna la bacheca. La scheda è consultabile anche da altri dispositivi.
 
 ## Come funziona
 
