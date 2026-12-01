@@ -27,3 +27,7 @@ Il mio percorso unisce formazione tecnica, filosofia e AI Development. Vi propon
 ### Fonti della proposta
 
 [Istat, Imprese e ICT 2025](https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2025/) misura l’adozione nelle imprese con almeno 10 addetti. La descrizione di community e servizi proviene dal [sito Datapizza](https://datapizza.tech/it). L’interesse per Build rimane un’ipotesi da testare.
+
+### Schede multipiattaforma
+
+Da Studio scegli **Collega il tuo progetto**. Incolla uno o due link HTTPS, scegli tipologia e intenzione, descrivi il pubblico, la demo e una decisione progettuale. La bozza resta sul dispositivo; l’anteprima prepara la scheda pubblica che l’autore conferma su GitHub. I filtri leggono tipo e intenzione dalle issue aperte. Le proposte commerciali aprono una conversazione, non un pagamento.
