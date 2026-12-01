@@ -33,3 +33,9 @@ Il mio percorso unisce formazione tecnica, filosofia e AI Development. Vi propon
 Da Studio scegli **Aggiungi prodotto**. Incolla uno o due link HTTPS, scegli tipologia e intenzione, descrivi il pubblico, la demo e una decisione progettuale. La bozza resta sul dispositivo; l’anteprima prepara la scheda pubblica che l’autore conferma su GitHub. I filtri leggono tipo e intenzione dalle issue aperte. Le proposte commerciali aprono una conversazione, non un pagamento.
 
 La home apre il catalogo. La proposta di placement e collaborazione, insieme ai limiti del pilota, è in `#proposta`. Le schede nuove usano il prefisso `[Products]`; quelle precedenti con `[Build]` restano compatibili.
+
+### Laboratorio facsimili
+
+Apri [Scenari](https://gabrielecorso8.github.io/datapizzabuild/#scenari), scegli un caso e prova prima **Come utente**, poi **Come team Datapizza**. Il primo prepara una scheda con intento e decisione; il secondo sceglie placement o collaborazione, suggerisce un interlocutore e salva una verifica. Il piano si può scaricare. I tre prodotti immaginari, le schede e i piani della simulazione non entrano nella bacheca pubblica e restano sul dispositivo.
+
+Il marchio usa il pittogramma e il lettering del logo SVG ufficiale. Products è composto in Poppins Regular per accostarsi al lettering; Poppins e Oddval sono i font di interfaccia rilevati sul sito, non una conferma del font di origine del logo disegnato.
