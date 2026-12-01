@@ -1,0 +1,3 @@
+# DataPizza Products
+
+Riferimento: https://datapizza.tech/it — rilevazione Firecrawl, 1 dicembre 2026. La schermata desktop mostra un titolo centrato sulla griglia chiara, call to action blu e scura e un cambio di sezione a fondo scuro. Branding rilevato: Poppins, Oddval, #1B64F5, #0D1F2E, #0B2A35 e #FDFEFF, pulsanti con raggio 8 px. Gli sfondi locali provengono da `/images/home/dotBackground.svg` e `/images/shared/squareBackgroundSection.svg`. Marchi e asset appartengono ai rispettivi titolari. La densità mobile, i filtri chiusi e la griglia delle schede sono scelte di questo prototipo indipendente. Le metriche di Datapizza non descrivono gli utenti di Products.

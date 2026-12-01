@@ -1,6 +1,6 @@
-# Datapizza Build
+# DataPizza Products
 
-[Presentazione](https://gabrielecorso8.github.io/datapizzabuild/) · [Prova Build Studio](https://gabrielecorso8.github.io/datapizzabuild/#studio)
+[Presentazione](https://gabrielecorso8.github.io/datapizzabuild/#proposta) · [Apri la bacheca](https://gabrielecorso8.github.io/datapizzabuild/#studio)
 
 Una candidatura indipendente di Gabriele Corso. Ho ripreso il linguaggio visivo pubblico di Datapizza per mostrare come potrebbe apparire una ramificazione di Jobs: chi costruisce con l’AI può presentare un prodotto e incontrare persone disposte a provarlo, migliorarlo o portarlo in azienda.
 
@@ -30,4 +30,6 @@ Il mio percorso unisce formazione tecnica, filosofia e AI Development. Vi propon
 
 ### Schede multipiattaforma
 
-Da Studio scegli **Collega il tuo progetto**. Incolla uno o due link HTTPS, scegli tipologia e intenzione, descrivi il pubblico, la demo e una decisione progettuale. La bozza resta sul dispositivo; l’anteprima prepara la scheda pubblica che l’autore conferma su GitHub. I filtri leggono tipo e intenzione dalle issue aperte. Le proposte commerciali aprono una conversazione, non un pagamento.
+Da Studio scegli **Aggiungi prodotto**. Incolla uno o due link HTTPS, scegli tipologia e intenzione, descrivi il pubblico, la demo e una decisione progettuale. La bozza resta sul dispositivo; l’anteprima prepara la scheda pubblica che l’autore conferma su GitHub. I filtri leggono tipo e intenzione dalle issue aperte. Le proposte commerciali aprono una conversazione, non un pagamento.
+
+La home apre il catalogo. La proposta di placement e collaborazione, insieme ai limiti del pilota, è in `#proposta`. Le schede nuove usano il prefisso `[Products]`; quelle precedenti con `[Build]` restano compatibili.
